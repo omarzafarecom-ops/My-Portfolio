@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git restore:*)",
+      "Bash(rm -rf .next)",
+      "Bash(timeout 3 npm run dev)",
+      "Bash(curl -s -I http://localhost:3000)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
